@@ -1,3 +1,4 @@
+"""Modele danych aplikacji NI rent oraz wczytywanie ich z plikow JSON."""
 import json
 from typing import Dict, List
 

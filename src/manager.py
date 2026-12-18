@@ -1,3 +1,4 @@
+"""Logika biznesowa aplikacji NI rent: rozliczenia mieszkan, najemcow i przelewow."""
 from datetime import datetime
 from typing import List
 
